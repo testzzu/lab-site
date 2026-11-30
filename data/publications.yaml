@@ -1754,3 +1754,25 @@
   url_code: ""
   category: "期刊论文"
   tags: []
+
+- authors: ["Y Bi", "P Wang", "P Wang", "X Ren", "J Liang"]
+  title: "Evolutionary ensemble learning for imbalanced classification: A genetic programming approach with class-wise pruning"
+  publication: "Swarm and Evolutionary Computation 111, 102616, 2026"
+  year: 2026
+  doi: ""
+  url_custom: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:jmjb1lOE9QIC"
+  url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:jmjb1lOE9QIC"
+  url_code: ""
+  category: "期刊论文"
+  tags: []
+
+- authors: ["X Ren", "M Zhao", "W Hu", "G Liu", "Y Bi"]
+  title: "Lightweight Medical Segmentation Network Based on Local Context Guided Feature Deep Fusion"
+  publication: "Journal of Zhengzhou University-Natural Science 58 (1), 65-71, 2026"
+  year: 2026
+  doi: ""
+  url_custom: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:dAp6zn-oMfAC"
+  url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:dAp6zn-oMfAC"
+  url_code: ""
+  category: "期刊论文"
+  tags: []
