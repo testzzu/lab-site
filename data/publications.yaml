@@ -1776,3 +1776,25 @@
   url_code: ""
   category: "期刊论文"
   tags: []
+
+- authors: ["M Wang", "H Sang", "Z Liu", "Y Bi"]
+  title: "A state-aware adaptive search algorithm for distributed flexible job shop scheduling with precedence constraints"
+  publication: "Swarm and Evolutionary Computation 111, 102627, 2026"
+  year: 2026
+  doi: ""
+  url_custom: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:OzeSX8-yOCQC"
+  url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:OzeSX8-yOCQC"
+  url_code: ""
+  category: "期刊论文"
+  tags: []
+
+- authors: ["P Cui", "Y Qian", "AY Lu", "Y Bi"]
+  title: "Med-FMG: A Fuzzy Feature Multi-Scale Framework with Genetic Programming for Medical Image Classification"
+  publication: "IEEE Transactions on Fuzzy Systems, 2026"
+  year: 2026
+  doi: ""
+  url_custom: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:JWITY9-sCbMC"
+  url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:JWITY9-sCbMC"
+  url_code: ""
+  category: "期刊论文"
+  tags: []
