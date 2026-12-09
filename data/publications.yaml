@@ -41,7 +41,7 @@
   url_custom: "https://ieeexplore.ieee.org/abstract/document/10558779"
   url_pdf: "https://ieeexplore.ieee.org/document/10558779"
   category: "综述论文"
-  tags: []
+  tags: ["进化计算", "生物标志物", "复杂疾病"]
 
 - authors: ["Ying, Bi", "Pablo Mesejo", "Stefano Cagnoni", "Mengjie Zhang"]
   title: "A Survey on Evolutionary Computation for Computer Vision and Image Analysis: Past, Present, and Future Trends"
@@ -51,7 +51,7 @@
   url_custom: "https://ieeexplore.ieee.org/abstract/document/9943992"
   url_pdf: "https://ieeexplore.ieee.org/abstract/document/9943992"
   category: "综述论文"
-  tags: []
+  tags: ["进化计算", "计算机视觉", "图像分析"]
 
 - authors: ["Harith Al-Sahaf", "Ying Bi", "Qi Chen", "Andrew Lensen", "Yi Mei", "Yanan Sun", "Binh Tran", "Bing Xue", "Mengjie Zhang"]
   title: "A Survey on Evolutionary Machine Learning"
@@ -785,7 +785,7 @@
   # url_code: ""
   # url_source: ""
   category: "会议论文"
-  tags: []
+  tags: ["遗传规划", "图像分类", "变异算子"]
 
 
 - authors: ["Ying, Bi", "Bing, Xue", "Mengjie, Zhang"]
@@ -940,7 +940,7 @@
   url_custom: "https://www.sciencedirect.com/science/article/pii/S092523121501766X"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["群智能", "码头调度", "存储分配"]
 
 - authors: ["Yanmin Liu", "Ying Bi", "Changling Sui", "Yuanfeng Luo","Zhuanzhou Zhang","Rui Liu"]
   title: "Simulation Study of Swarm Intelligence Based on Life Evolution Behavior"
@@ -952,7 +952,7 @@
   # url_code: ""
   # url_source: ""
   category: "期刊论文"
-  tags: []
+  tags: ["群智能", "生命演化行为", "仿真"]
 
 - authors: ["Jigang Fan", "Ying Bi", "Bing Xue", "Mengjie Zhang"]
   title: "Flexible Region Detection-based Genetic Programming for Fish Classification With Low-Quality Images"
@@ -1000,7 +1000,7 @@
   # url_code: ""
   # url_source: ""
   category: "会议论文"
-  tags: []
+  tags: ["进化计算", "进化深度学习", "图像分析"]
 
 - authors: ["Caitong Yue", "Liming Liu", "Jing Liang", "Gongping Li", "Ying Bi", "Mingyuan Yu"]
   title: "Multimodal Multi-Objective Flexible Job Shop Scheduling: A Preliminary Study"
@@ -1108,7 +1108,7 @@
   # url_code: ""
   # url_source: ""
   category: "会议论文"
-  tags: []
+  tags: ["进化计算", "进化深度学习", "图像分析"]
 
 - authors: ["Yi Liu", "Ying Bi", "Yu Cui", "Chengyuan Zhu", "Wen Cheng", "Mingkai Sheng", "Yiding Zhang"]
   title: "Adapting explainable Decision Sets to Continuous-based Real-World Problems"
@@ -1607,7 +1607,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:TaaCk18tZOkC"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["多目标遗传规划", "集成学习", "医学图像分类"]
 
 - authors: ["W Guo", "Y Fu", "Y Bi", "J Liang"]
   title: "Pareto-Wise Ranking Generator for Multi-objective Coevolutionary Generative Adversarial Networks"
@@ -1618,7 +1618,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:jtI9f0ekYq0C"
   url_code: ""
   category: "会议论文"
-  tags: []
+  tags: ["多目标优化", "协同进化", "生成对抗网络"]
 
 - authors: ["M Yu", "W Pan", "C Yue", "Y Bi", "S Zhu", "Y Jin", "J Liang"]
   title: "Expensive Multimodal Multiobjective Optimization: A Kriging-Assisted Differential Evolution Algorithm With Zoning Search"
@@ -1629,7 +1629,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:X0DADzN9RKwC"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["昂贵多模态多目标优化", "克里金模型", "差分进化"]
 
 - authors: ["Y Li", "Y Bi"]
   title: "A New Genetic Programming Approach to Spatial Feature Construction in Hyperspectral Image Classification"
@@ -1640,7 +1640,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:z8nqeaKD1nsC"
   url_code: ""
   category: "会议论文"
-  tags: []
+  tags: ["遗传规划", "高光谱图像分类", "空间特征构建"]
 
 - authors: ["Y Bi", "J Chen", "C Yue", "J Liang"]
   title: "An Improved Evolutionary Algorithm with Joint Encoding for Multiobjective Feature Selection in Classification"
@@ -1651,7 +1651,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:c_xDhezhKKUC"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["进化算法", "多目标特征选择", "联合编码"]
 
 - authors: ["Y Bi", "Q Zhao", "J Liang", "B Xue", "M Zhang"]
   title: "EEHS: Efficient Evolution of Heuristic Strategies via Hierarchical Strategist-Worker LLM Collaboration"
@@ -1662,7 +1662,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:lYAcb2jw7qUC"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["大语言模型", "启发式策略演化", "分层协作"]
 
 - authors: ["J Xu", "Y Bi", "M Chen", "J Liang"]
   title: "分子预训练模型及其在药物发现中的应用综述"
@@ -1673,7 +1673,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:37UQlXuwjP4C"
   url_code: ""
   category: "综述论文"
-  tags: []
+  tags: ["分子预训练模型", "药物发现"]
 
 - authors: ["J Liang", "Z Li", "P Wang", "X Ren", "Y Bi", "C Yue"]
   title: "Genetic Programming with Diversity Enhancement Strategy for Feature Learning in Classification"
@@ -1684,18 +1684,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:Ic1VZgkJnDsC"
   url_code: ""
   category: "会议论文"
-  tags: []
-
-- authors: ["R Wang", "Y Bi"]
-  title: "The Precautionary Paradox in Environmental Disputes: Navigating Uncertainty and Legal Authority in International Investment Law"
-  publication: "Transnational Environmental Law, 1-30, 2026"
-  year: 2026
-  doi: ""
-  url_custom: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:nqdriD65xNoC"
-  url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:nqdriD65xNoC"
-  url_code: ""
-  category: "期刊论文"
-  tags: []
+  tags: ["遗传规划", "多样性增强", "特征学习"]
 
 - authors: ["J Liang", "K Yu", "Y Bi", "C Yue", "M Yu", "W Guo", "K Chen"]
   title: "Swarm Intelligence-Based Evolutionary Machine Learning"
@@ -1705,8 +1694,8 @@
   url_custom: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:pQTOvowfQioC"
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:pQTOvowfQioC"
   url_code: ""
-  category: "期刊论文"
-  tags: []
+  category: "专著/书籍"
+  tags: ["群体智能", "进化机器学习"]
 
 - authors: ["W Yi", "X He", "X Chen", "Y Bi", "B Niu"]
   title: "Improved adaptive large neighborhood search algorithm for the commodity constrained split delivery vehicle routing problem with time windows"
@@ -1717,7 +1706,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:c59VksA5Vz4C"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["车辆路径问题", "自适应大邻域搜索", "时间窗"]
 
 - authors: ["Y Bi", "P Wang", "P Wang", "X Ren", "J Liang"]
   title: "Evolutionary ensemble learning for imbalanced classification: A genetic programming approach with class-wise pruning"
@@ -1728,7 +1717,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:jmjb1lOE9QIC"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["遗传规划", "不平衡分类", "集成学习"]
 
 - authors: ["X Ren", "M Zhao", "W Hu", "G Liu", "Y Bi"]
   title: "Lightweight Medical Segmentation Network Based on Local Context Guided Feature Deep Fusion"
@@ -1739,7 +1728,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:dAp6zn-oMfAC"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["医学图像分割", "轻量化网络", "特征融合"]
 
 - authors: ["M Wang", "H Sang", "Z Liu", "Y Bi"]
   title: "A state-aware adaptive search algorithm for distributed flexible job shop scheduling with precedence constraints"
@@ -1750,7 +1739,7 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:OzeSX8-yOCQC"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["柔性作业车间调度", "自适应搜索", "优先约束"]
 
 - authors: ["P Cui", "Y Qian", "AY Lu", "Y Bi"]
   title: "Med-FMG: A Fuzzy Feature Multi-Scale Framework with Genetic Programming for Medical Image Classification"
@@ -1761,4 +1750,4 @@
   url_pdf: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WI2ykPAAAAAJ&cstart=100&pagesize=100&citation_for_view=WI2ykPAAAAAJ:JWITY9-sCbMC"
   url_code: ""
   category: "期刊论文"
-  tags: []
+  tags: ["医学图像分类", "遗传规划", "模糊特征"]
