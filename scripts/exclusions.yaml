@@ -1,0 +1,32 @@
+# 同步排除规则（scripts/sync_publications.py 每周同步时强制执行）
+#
+# 背景：Google Scholar 作者主页（WI2ykPAAAAAJ）会把同名/同缩写其他学者的论文
+# 合并进来（如 "Y Bi" 撞上法学作者），且无法在 Scholar 端删除。
+# 本文件是仓库侧的永久黑名单，同步脚本找不到本文件会直接报错退出，
+# 确保不会在无防护状态下抓取。
+#
+# 匹配方式：
+#   titles   — 标题精确匹配（忽略大小写、多余空格、末尾句点）
+#   keywords — 词边界匹配，作用于 标题+期刊名；添加短词时注意误伤，
+#              现有词表刻意只收法学领域词，不会命中团队的真实论文
+#
+# 添加新规则：在对应小节追加一行即可，无需改 Python 代码。
+# 每周一 CI 日志会打印 "Skipped (excluded via ...)"，可据此确认拦截情况。
+
+titles:
+  - "The State Administration for Market Regulation and Its Leniency Programme: Infusing a Dose of Trust and Predictability"
+  - "The Precautionary Paradox in Environmental Disputes: Navigating Uncertainty and Legal Authority in International Investment Law"
+
+keywords:
+  # 法学领域撞名（两起误收均为法学论文）
+  - "competition law"
+  - "antitrust"
+  - "leniency"
+  - "jurisprudence"
+  - "criminal law"
+  - "civil law"
+  - "administrative law"
+  - "environmental law"
+  - "investment law"
+  - "international law"
+  - "law review"

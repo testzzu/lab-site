@@ -12,3 +12,4 @@ assets/jsconfig.json
 _vendor/
 %SystemDrive%/
 .claude/
+__pycache__/

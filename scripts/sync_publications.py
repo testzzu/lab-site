@@ -4,6 +4,7 @@ Sync publications from Google Scholar (via SerpAPI) to data/publications.yaml.
 Uses the google_scholar_author endpoint with Ying Bi's author ID to fetch
 the complete publication list from her verified Google Scholar profile.
 Optionally uses DeepSeek API to infer paper categories.
+Papers matching the blocklist in scripts/exclusions.yaml are never imported.
 
 Requirements:
     pip install requests pyyaml
@@ -18,6 +19,7 @@ Usage:
 
 import json
 import os
+import re
 import sys
 import difflib
 from pathlib import Path
@@ -52,14 +54,13 @@ AUTHOR_ID = "WI2ykPAAAAAJ"
 PUBLICATIONS_FILE = Path("data/publications.yaml")
 NUM_PER_PAGE = 100
 
-# Titles that must never be imported: Google Scholar profiles occasionally merge
-# papers by a different author sharing the same initial+name, so these are filtered
-# out on every sync run. Matched case-insensitively against a normalized title.
-EXCLUDED_TITLES = [
-    "The State Administration for Market Regulation and Its Leniency Programme: Infusing a Dose of Trust and Predictability",
-]
+# Manual exclusion rules (scripts/exclusions.yaml): the Google Scholar profile
+# contains papers merged in from other researchers sharing the same initials,
+# and they cannot be removed on the Scholar side. The rules file is the single
+# source of truth; the sync refuses to run without it.
+EXCLUSIONS_FILE = Path(__file__).resolve().parent / "exclusions.yaml"
 
-CATEGORY_OPTIONS = ["专著/书籍", "综述论文", "期刊论文", "会议论文"]
+CATEGORY_OPTIONS = ["专著/书籍", "综述论文", "期刊论文", "会议论文", "不相关"]
 
 CLASSIFY_PROMPT = """For each paper below, determine its category and generate 1-3 concise Chinese tags summarizing key topics/methods. Reply with a JSON array of objects, one per paper, in the same order.
 
@@ -68,11 +69,13 @@ Categories:
 - "会议论文": conference paper (CEC, GECCO, IVCNZ, SSCI, proceedings, etc.)
 - "综述论文": survey / review paper (title mentions "survey", "review", "综述")
 - "专著/书籍": book or monograph
+- "不相关": NOT this author's research output. Use this when the topic is clearly outside evolutionary computation, machine learning, computer vision, and their applications (e.g., law, economics, finance, management, humanities, social sciences), or when the paper clearly belongs to a different researcher merged into the profile by mistake.
 
 Tag rules:
 - 1-3 Chinese tags per paper, short and specific (e.g., "遗传规划", "图像分类", "特征学习", "遥感", "故障诊断")
 - Use terminology from the paper title/venue
 - Do NOT include generic terms like "人工智能" or "机器学习" unless the paper is specifically about those topics
+- For "不相关" papers, return an empty tag list
 
 Return format: [{"category": "...", "tags": ["tag1", "tag2", "tag3"]}, ...]
 
@@ -137,15 +140,34 @@ def _normalize_title(title):
     return " ".join((title or "").lower().split()).rstrip(".")
 
 
-def is_excluded(article):
-    """Check whether an article is on the manual exclusion list."""
+def load_exclusions():
+    """Load exclusion rules. Fail loudly when missing: they block misattributed
+    papers that cannot be removed on the Scholar side, so syncing without them
+    would let those papers back in."""
+    if not EXCLUSIONS_FILE.exists():
+        print(f"Error: exclusion rules not found at {EXCLUSIONS_FILE}")
+        print("Refusing to sync without them (they block papers misattributed to this profile).")
+        sys.exit(1)
+    with open(EXCLUSIONS_FILE, "r", encoding="utf-8") as f:
+        data = yaml.safe_load(f) or {}
+    titles = [t for t in (data.get("titles") or []) if str(t).strip()]
+    keywords = [k for k in (data.get("keywords") or []) if str(k).strip()]
+    return {"titles": titles, "keywords": keywords}
+
+
+def match_exclusion(article, exclusions):
+    """Return a human-readable description of the matched rule, or None."""
     new_title = _normalize_title(article.get("title", ""))
     if not new_title:
-        return False
-    for excluded in EXCLUDED_TITLES:
-        if _normalize_title(excluded) == new_title:
-            return True
-    return False
+        return None
+    for t in exclusions["titles"]:
+        if _normalize_title(str(t)) == new_title:
+            return f"title rule ({str(t)[:60]}...)"
+    blob = new_title + " " + _normalize_title(article.get("publication", ""))
+    for kw in exclusions["keywords"]:
+        if re.search(rf"\b{re.escape(str(kw).lower())}\b", blob):
+            return f"keyword '{kw}'"
+    return None
 
 
 def is_duplicate(article, existing_pubs):
@@ -344,6 +366,10 @@ def main():
         sys.exit(1)
 
     print("Fetching articles from Google Scholar (SerpAPI)...")
+
+    exclusions = load_exclusions()
+    print(f"Exclusion rules loaded: {len(exclusions['titles'])} title(s), {len(exclusions['keywords'])} keyword(s)")
+
     articles = fetch_all_articles()
     print(f"Total articles fetched: {len(articles)}\n")
 
@@ -359,9 +385,10 @@ def main():
     new_papers = []
     skipped = 0
     for article in articles:
-        if is_excluded(article):
+        reason = match_exclusion(article, exclusions)
+        if reason:
             skipped += 1
-            print(f"  Skipped (excluded): {article.get('title', '')[:80]}")
+            print(f"  Skipped (excluded via {reason}): {article.get('title', '')[:70]}")
             continue
         if is_duplicate(article, existing_pubs):
             continue
@@ -370,7 +397,7 @@ def main():
         existing_pubs.append(pub)
 
     if skipped:
-        print(f"\n{skipped} article(s) skipped via EXCLUDED_TITLES.")
+        print(f"\n{skipped} article(s) skipped by exclusion rules.")
 
     if not new_papers:
         print("No new publications found. Data is up to date.")
@@ -386,8 +413,22 @@ def main():
         title_short = pub["title"][:80] + ("..." if len(pub["title"]) > 80 else "")
         print(f"  [{pub['year']}] [{cat}] [{tags_str}] {title_short}")
 
-    print(f"\n{len(new_papers)} new publications added. Appending to {PUBLICATIONS_FILE}...")
-    append_new_pubs(new_papers)
+    # Drop papers the classifier flagged as not belonging to this author/lab.
+    # They are NOT recorded anywhere, so a wrongly rejected paper is simply
+    # re-fetched and re-classified on the next sync run instead of being lost.
+    accepted = [p for p in new_papers if p["category"] != "不相关"]
+    rejected = [p for p in new_papers if p["category"] == "不相关"]
+    if rejected:
+        print(f"\n{len(rejected)} paper(s) marked 不相关 by the classifier and skipped:")
+        for pub in rejected:
+            print(f"  - [{pub['year']}] {pub['title'][:80]}")
+
+    if not accepted:
+        print("\nNothing to add after filtering 不相关 papers.")
+        return
+
+    print(f"\n{len(accepted)} new publications added. Appending to {PUBLICATIONS_FILE}...")
+    append_new_pubs(accepted)
     print("Done.")
 
 
