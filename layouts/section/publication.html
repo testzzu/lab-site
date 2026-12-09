@@ -162,7 +162,9 @@
                 <a href="{{ $url }}" {{ if and $url (hasPrefix $url "http") }}target="_blank" rel="noopener"{{ end }}>{{ $it.title }}</a>,
 
                 {{ $venue := or $it.publisher $it.publication }}
-                {{ if $venue }}{{ $venue }}{{ end }}{{ if and $venue $it.year }} {{ end }}{{ if $it.year }}{{ $it.year }}{{ end }}
+                {{/* Scholar venues often already end with the year; only append when missing. */}}
+                {{ $venueHasYear := and $venue $it.year (findRE (printf "\\b%d\\b" $it.year) $venue) }}
+                {{ if $venue }}{{ $venue }}{{ end }}{{ if and $venue $it.year (not $venueHasYear) }} {{ end }}{{ if and $it.year (not $venueHasYear) }}{{ $it.year }}{{ end }}
 
                 {{ with $it.doi }}, DOI: {{ printf "https://doi.org/%s" . }}{{ end }}.
 
