@@ -261,18 +261,6 @@
   category: "期刊论文"
   tags: [ "多模态多目标优化", "分布式控制结构", "个性化药物靶点", "精准医学"]
 
-- authors: ["Dylon Zheng", "Ivy Liu", "Ying Bi", "Ross Vennell","Dana Briscoe", "Bing Xue", "Mengjie Zhang"]   # 16
-  title: "A new multi-object tracking pipeline based on computer vision techniques for mussel farms"
-  publication: "Swarm and Evolutionary Computation"
-  year: 2024
-  doi: ""
-  url_custom: "https://doi.org/10.1080/03036758.2023.2240466"
-  url_pdf: "https://doi.org/10.1080/03036758.2023.2240466"
-  # url_code: "https://github.com/HugoBlox/hugo-blox-builder"
-  # url_source: "https://github.com/HugoBlox/hugo-blox-builder"
-  category: "期刊论文"
-  tags: [ "目标追踪", "计算机视觉", "目标检测", "目标描述", "水产养殖", "贻贝养殖"]
-
 - authors: ["Wenjie Sun", "Chengke Wu", "Qinge Xiao", "Junjie Jiang","Yuanjun Guo", "Ying Bi", "Xingyu Wu", "Zhile Yang"]   # 17
   title: "CauseTerML: Causal Learning via Term Mining for Assessing Review Discrepancies"
   publication: "IEEE Transactions on Artificial Intelligence "
@@ -445,7 +433,7 @@
   title: "A new multi-object tracking pipeline based on computer vision techniques for mussel farms"
   publication: "Journal of the Royal Society of New Zealand"
   year: 2023
-  doi: "https://doi.org/10.1080/03036758.2023.2240466"
+  doi: "10.1080/03036758.2023.2240466"
   url_custom: "https://www.tandfonline.com/doi/full/10.1080/03036758.2023.2240466#abstract"
   url_pdf: "https://www.tandfonline.com/doi/full/10.1080/03036758.2023.2240466#abstract"
   # url_code: "https://github.com/HugoBlox/hugo-blox-builder"
@@ -791,7 +779,7 @@
   title: "Genetic Programming with A New Representation and A New Mutation Operator for Image Classification."
   publication: "GECCO"
   year: 2021
-  doi: "10.1109/CEC45853.2021.9504737"
+  doi: "10.1145/3449726.3459468"
   url_custom: "https://dl.acm.org/doi/10.1145/3449726.3459468"
   url_pdf: "https://dl.acm.org/doi/pdf/10.1145/3449726.3459468"
   # url_code: ""
@@ -966,30 +954,6 @@
   category: "期刊论文"
   tags: []
 
-- authors: ["Ke Chen", "Tianqing Wu", "Ying Bi", "Jing Liang", "Kunjie Yu"]
-  title: "Dynamic Threshold Selection in Genetic Programming for Imbalanced Fault Diagnosis"
-  publication: "2025 IEEE Congress on Evolutionary Computation (CEC)"
-  year: 2025
-  doi: "10.1109/CEC65147.2025.11043109"
-  url_custom: "https://ieeexplore.ieee.org/document/11043109"
-  url_pdf: ""
-  # url_code: ""
-  # url_source: ""
-  category: "会议论文"
-  tags: ["故障诊断", "准确性", "计算建模","遗传编程","进化计算","动态规划"]
-
-- authors: ["Kunjie Yu", "Jintao Lian", "Ying Bi", "Jing Liang"]
-  title: "Automatic Feature Learning via Genetic Programming with Flexible Filtering for Skin Cancer Image Classification"
-  publication: "2025 IEEE Congress on Evolutionary Computation (CEC)"
-  year: 2025
-  doi: "10.1109/CEC65147.2025.11042919"
-  url_custom: "https://ieeexplore.ieee.org/document/11042919"
-  url_pdf: ""
-  # url_code: ""
-  # url_source: ""
-  category: "会议论文"
-  tags: ["表示学习", "训练", "过滤","噪声", "遗传编程","特征提取","鲁棒性","计算效率","皮肤癌","图像分类"]
-
 - authors: ["Jigang Fan", "Ying Bi", "Bing Xue", "Mengjie Zhang"]
   title: "Flexible Region Detection-based Genetic Programming for Fish Classification With Low-Quality Images"
   publication: "2025 IEEE Congress on Evolutionary Computation (CEC)"
@@ -1027,11 +991,11 @@
   tags: ["精准农业", "多样性接收", "作物", "遗传编程", "进化计算", "特征提取", "高光谱成像", "图像分类", "过拟合", "遗传算子"]
 
 - authors: ["Stefano Cagnoni", "Ying Bi", "Yanan Sun"]
-  title: "Evolutionary computation and evolutionary deep learning for image analysis, signal processing and pattern recognition"
+  title: "Evolutionary Computation and Evolutionary Deep Learning for Image Analysis, Signal Processing, and Pattern Recognition"
   publication: "Proceedings of the 2025 Genetic and Evolutionary Computation Conference Companion"
   year: 2025
   doi: "10.1145/3712255.3716517"
-  url_custom: "https://dl.acm.org/doi/10.1145/3638530.3648410"
+  url_custom: "https://dl.acm.org/doi/10.1145/3712255.3716517"
   url_pdf: ""
   # url_code: ""
   # url_source: ""
